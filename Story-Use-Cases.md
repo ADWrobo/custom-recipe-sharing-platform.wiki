@@ -126,3 +126,23 @@
 | User clicks Add review button | System prompts for rating and review |
 | User rates the recipe and adds their review | System uses the provided rating to calculate a new rating for the recipe |
 |  | System verifies the review comment is not null, and adds it to the list of reviews for the recipe |
+
+## As a first-time cooker, I want to see helpful tips from other first-time cookers such as substitutions for hard-to-find ingredients, so that I can feel more confident in experimentation in the kitchen.
+
+| User Action | System Response |
+| --- | --- |
+| User accesses the cooking tips section on the website. | System displays the cooking tips section, highlighting tips specifically from other first-time cookers. |
+| User searches for tips on ingredient substitutions. | System validates the input and prepares to search for tips related to ingredient substitutions. |
+| User clicks the 'Search Tips' button. | System queries the database for cooking tips related to ingredient substitutions from other first-time cookers. |
+| | System retrieves and displays a list of helpful tips, including ingredient substitutions. |
+| User selects a tip that matches their current cooking needs. | System displays the full details of the selected tip, including the substitute ingredient, quantity needed, and any adjustments to the cooking process. |
+| User applies the tip to their cooking process. | System remains idle, providing an option for the user to contribute their own tip after cooking. |
+
+## As a first-time cooker, I want to see a glossary of basic cooking terms, so that I don’t get confused by unfamiliar words in recipes.
+| User Action | System Response |
+| --- | --- |
+| User accesses the glossary section on the website. | System displays the glossary section with a focus on basic cooking terms. |
+| User browses through the glossary alphabetically or uses a search function. | System provides an alphabetical list and a search bar for finding specific cooking terms. |
+| User inputs a specific term into the search bar. | System validates the input and displays the definition of the cooking term. |
+| User selects a term from the alphabetical list. | System displays the definition, usage, and possibly a video or picture to illustrate the term. |
+| User interacts with the term definition for further information. | System provides additional resources or recipes related to the term to deepen the user's understanding. |
